@@ -7,6 +7,7 @@ const port = Number(process.env.PORT || 5173);
 
 const types = {
   ".css": "text/css; charset=utf-8",
+  ".fbx": "application/octet-stream",
   ".html": "text/html; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
   ".json": "application/json; charset=utf-8",
